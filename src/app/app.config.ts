@@ -10,11 +10,9 @@ import {
   withFetch,
   withInterceptors,
 } from '@angular/common/http';
-<<<<<<< HEAD
 
-=======
 import { provideAnimations } from '@angular/platform-browser/animations';
->>>>>>> e3f836a5224278725f9ef46e67fe1431ec3f832f
+
 import { provideToastr } from 'ngx-toastr';
 import { headersInterceptor } from './core/interceptors/headers.interceptor';
 import { errorInterceptor } from './core/interceptors/error.interceptor';
@@ -36,11 +34,11 @@ export const appConfig: ApplicationConfig = {
       withFetch(),
       withInterceptors([headersInterceptor, errorInterceptor])
     ),
-<<<<<<< HEAD
 
-=======
+
+
     provideAnimations(),
->>>>>>> e3f836a5224278725f9ef46e67fe1431ec3f832f
+
     provideClientHydration(),
     provideAnimationsAsync(),
     provideToastr(),
