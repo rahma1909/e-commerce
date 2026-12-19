@@ -36,11 +36,15 @@ $ecommerce-theme: mat.define-light-theme(
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
+<<<<<<< HEAD
 @include mat.core-theme($ecommerce-theme);
 @include mat.toolbar-theme($ecommerce-theme);
 @include mat.sidenav-theme($ecommerce-theme);
 @include mat.icon-theme($ecommerce-theme);
 @include mat.badge-theme($ecommerce-theme);
+=======
+@include mat.all-component-themes($ecommerce-theme);
+>>>>>>> e3f836a5224278725f9ef46e67fe1431ec3f832f
 
 /* You can add global styles to this file, and also import other style files */
 
